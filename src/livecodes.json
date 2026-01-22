@@ -1,0 +1,32 @@
+{
+  "title": "Untitled Project",
+  "description": "",
+  "head": "<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+  "htmlAttrs": "lang=\"en\" class=\"\"",
+  "tags": [],
+  "activeEditor": "script",
+  "markup": {
+    "language": "html",
+    "content": "<!DOCTYPE html>\r\n<html lang=\"en\">\r\n<head>\r\n    <meta charset=\"UTF-8\">\r\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\r\n    <title>World Time</title>\r\n    <link rel=\"stylesheet\" href=\"style.css\">\r\n</head>\r\n<body>\r\n    <div class=\"container\">\r\n        <h1>World Time</h1>\r\n        <div class=\"time-zones\">\r\n            <div class=\"time-zone\">\r\n                <h2>Malaysia (Kuala Lumpur)</h2>\r\n                <div id=\"malaysia-time\"></div>\r\n            </div>\r\n            <div class=\"time-zone\">\r\n                <h2>Indonesia (Jakarta)</h2>\r\n                <div id=\"jakarta-time\"></div>\r\n            </div>\r\n            <div class=\"time-zone\">\r\n                <h2>Singapore</h2>\r\n                <div id=\"singapore-time\"></div>\r\n            </div>\r\n            <div class=\"time-zone\">\r\n                <h2>Philippines (Manila)</h2>\r\n                <div id=\"philippines-time\"></div>\r\n            </div>\r\n            <div class=\"time-zone\">\r\n                <h2>Brunei (Bandar Seri Begawan)</h2>\r\n                <div id=\"brunei-time\"></div>\r\n            </div>\r\n            <div class=\"time-zone\">\r\n                <h2>Selangor</h2>\r\n                <div id=\"selangor-time\"></div>\r\n            </div>\r\n            <div class=\"time-zone\">\r\n                <h2>Sarawak</h2>\r\n                <div id=\"sarawak-time\"></div>\r\n            </div>\r\n        </div>\r\n    </div>\r\n    <script src=\"script.js\"></script>\r\n</body>\r\n</html>"
+  },
+  "style": {
+    "language": "css",
+    "content": "body {\r\n    font-family: sans-serif;\r\n    background-color: #f4f4f4;\r\n    margin: 0;\r\n    padding: 0;\r\n    display: flex;\r\n    justify-content: center;\r\n    align-items: center;\r\n    min-height: 100vh;\r\n}\r\n\r\n.container {\r\n    background-color: #fff;\r\n    border-radius: 8px;\r\n    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);\r\n    padding: 20px;\r\n    width: 80%;\r\n    max-width: 800px;\r\n    text-align: center;\r\n}\r\n\r\n.time-zones {\r\n    display: flex;\r\n    flex-wrap: wrap;\r\n    justify-content: space-around;\r\n    margin-top: 20px;\r\n}\r\n\r\n.time-zone {\r\n    flex: 1;\r\n    margin: 10px;\r\n    padding: 15px;\r\n    border: 1px solid #ddd;\r\n    border-radius: 5px;\r\n    min-width: 200px;\r\n}\r\n\r\n.time-zone h2 {\r\n    font-size: 1.2em;\r\n    margin-bottom: 10px;\r\n}\r\n\r\n#malaysia-time, #jakarta-time, #singapore-time, #philippines-time, #brunei-time, #selangor-time, #sarawak-time {\r\n    font-size: 1.5em;\r\n    font-weight: bold;\r\n}"
+  },
+  "script": {
+    "language": "javascript",
+    "content": "function updateTime() {\r\n    // Waktu Malaysia (Kuala Lumpur) - Waktu standar Malaysia\r\n    const malaysiaTime = new Date().toLocaleString('en-US', { timeZone: 'Asia/Kuala_Lumpur', timeStyle: 'medium', hour12: false });\r\n    document.getElementById('malaysia-time').textContent = malaysiaTime;\r\n\r\n    // Waktu Indonesia (Jakarta) - Waktu Indonesia Barat (WIB)\r\n    const jakartaTime = new Date().toLocaleString('en-US', { timeZone: 'Asia/Jakarta', timeStyle: 'medium', hour12: false });\r\n    document.getElementById('jakarta-time').textContent = jakartaTime;\r\n\r\n    // Waktu Singapore - Waktu standar Singapore\r\n    const singaporeTime = new Date().toLocaleString('en-US', { timeZone: 'Asia/Singapore', timeStyle: 'medium', hour12: false });\r\n    document.getElementById('singapore-time').textContent = singaporeTime;\r\n\r\n    // Waktu Philippines (Manila) - Waktu standar Filipina\r\n    const philippinesTime = new Date().toLocaleString('en-US', { timeZone: 'Asia/Manila', timeStyle: 'medium', hour12: false });\r\n    document.getElementById('philippines-time').textContent = philippinesTime;\r\n\r\n    // Waktu Brunei (Bandar Seri Begawan) - Waktu standar Brunei\r\n    const bruneiTime = new Date().toLocaleString('en-US', { timeZone: 'Asia/Brunei', timeStyle: 'medium', hour12: false });\r\n    document.getElementById('brunei-time').textContent = bruneiTime;\r\n\r\n    // Waktu Selangor - Mengikuti waktu Malaysia\r\n    document.getElementById('selangor-time').textContent = malaysiaTime;\r\n\r\n    // Waktu Sarawak - Mengikuti waktu Malaysia\r\n    document.getElementById('sarawak-time').textContent = malaysiaTime;\r\n}\r\n\r\n// Memperbarui waktu setiap detik\r\nsetInterval(updateTime, 1000);\r\n\r\n// Memanggil updateTime sekali saat halaman dimuat agar waktu langsung ditampilkan\r\nupdateTime();"
+  },
+  "stylesheets": [],
+  "scripts": [],
+  "cssPreset": "",
+  "processors": [],
+  "customSettings": {},
+  "imports": {},
+  "types": {},
+  "tests": {
+    "language": "typescript",
+    "content": ""
+  },
+  "version": "47"
+}
